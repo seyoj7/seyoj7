@@ -77,10 +77,10 @@ quote: "Simplicity is prerequisite for reliability." — Edsger W. Dijkstra
 <div align="center">
   <p align="center">
     <a href="https://github.com/seyoj7">
-      <img height="180em" src="https://github-readme-stats-git-master-rickstaa.vercel.app/api?username=seyoj7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="Joyesh's GitHub Stats" />
+      <img height="180em" src="https://github-readme-stats-joyesh.vercel.app/api?username=seyoj7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="Joyesh's GitHub Stats" />
     </a>
     <a href="https://github.com/seyoj7">
-      <img height="180em" src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/top-langs/?username=seyoj7&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Joyesh's Top Languages" />
+      <img height="180em" src="https://github-readme-stats-joyesh.vercel.app/api/top-langs/?username=seyoj7&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Joyesh's Top Languages" />
     </a>
   </p>
   <p align="center">
